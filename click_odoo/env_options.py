@@ -83,6 +83,10 @@ class env_options:
             f,
             click.Option(
                 ("--load-server-wide-modules",),
+                envvar=[
+                    "ODOO_LOAD_SERVER_WIDE_MODULES",
+                    "CLICK_ODOO_LOAD_SERVER_WIDE_MODULES",
+                ],
                 is_flag=True,
                 help="Load the server wide modules before running the "
                 "command. This is needed when a server wide module "
